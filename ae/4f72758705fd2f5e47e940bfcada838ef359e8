@@ -1,0 +1,19 @@
+src/content/blog/paper-reading/2026-12-07-sera.md
+  s_7c9f955d3c6aca::t_988166e3f87113 1-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "ae4f72758705fd2f5e47e940bfcada838ef359e8",
+  "prompts": {},
+  "sessions": {
+    "s_7c9f955d3c6aca": {
+      "agent_id": {
+        "tool": "chengxiaobang",
+        "id": "s_dfzhfx6m9jyj",
+        "model": "MiniMax-M4"
+      },
+      "human_author": "Kun Zhang （章坤）（FU-IBU） <kun.z@trip.com>"
+    }
+  }
+}
